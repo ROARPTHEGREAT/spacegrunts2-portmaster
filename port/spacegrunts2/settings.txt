@@ -1,0 +1,9 @@
+# Panel size: auto, or for example 720x480
+resolution=auto
+# Text/menu size: 0 = automatic, otherwise 320 (largest) to 639 (smallest)
+ui_height=0
+# gamepad, or keyboard if the buttons do nothing on your firmware
+input=gamepad
+# How long a direction is held before you keep walking, in 1/60 s.
+# Raise it if you still walk too far, lower it to run sooner.
+hold_delay=15

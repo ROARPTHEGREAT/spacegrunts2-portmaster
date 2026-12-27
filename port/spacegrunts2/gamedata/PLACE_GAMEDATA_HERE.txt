@@ -1,0 +1,1 @@
+Copy spacegrunts2.dat from your own copy of the game into this folder.

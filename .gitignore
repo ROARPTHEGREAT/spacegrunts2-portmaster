@@ -1,0 +1,20 @@
+# never commit game files, Unity files, saves or logs
+*.apk
+*.xapk
+*.obb
+*.port
+*.dat
+*.dll
+*.exe
+*.zip
+__pycache__/
+log.txt
+log.prev.txt
+patchlog.txt
+.setup_done
+saves/
+savedata/
+port/spacegrunts2/data/
+port/spacegrunts2/cache/
+port/spacegrunts2/gamedata/*
+!port/spacegrunts2/gamedata/*.txt
