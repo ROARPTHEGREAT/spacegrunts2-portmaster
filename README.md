@@ -60,6 +60,16 @@ A [PortMaster](https://portmaster.games) port by [ROARPTHEGREAT](https://github.
 The launcher and port files are MIT ([LICENSE](LICENSE)). Bundled tools keep their own licences, listed in the port
 folder. The game and its trademarks belong to their owners, who are not affiliated with this project.
 
+## Main contributor
+
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/ROARPTHEGREAT"><img src="https://github.com/ROARPTHEGREAT.png?size=160" alt="ROARPTHEGREAT" width="80" height="80"><br><b>ROARPTHEGREAT</b></a><br><sub>Port creator and maintainer</sub></td>
+  </tr>
+</table>
+
+Want to help? Read the [contributing guide](https://github.com/ROARPTHEGREAT/.github/blob/main/CONTRIBUTING.md).
+
 ## More ports
 
 <table>
